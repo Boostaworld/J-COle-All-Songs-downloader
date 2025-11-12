@@ -1,0 +1,5 @@
+lyricsgenius
+spotipy
+yt-dlp
+tqdm
+spotdl
